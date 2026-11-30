@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Lecturer and Researcher (ATER) at the University of Strasbourg, where I teach various Natural Language Processing (NLP) and Generative Artificial Intelligence (AI) related classes for humanities and linguistics students. 
+I am a Lecturer and Researcher (ATER) at the University of Strasbourg, where I teach various Natural Language Processing (NLP) and Generative Artificial Intelligence (AI) related classes for humanities and linguistics students.
 
 Previously, I worked as a Research Professor (post-doctoral position) on the <a href="https://sites.google.com/view/chosuncds-eng/about-us/HK_Project">Elderly Speech Korea Project</a>, at Chosun University, South Korea, under the supervision of Professor <a href="https://sites.google.com/site/eonsuk/home">Eon-Suk Ko</a>. I worked on two research projects: (1) analyzing linguistic biomarkers of cognitive impairment in neurocognitive disorders and Alzheimer’s dementia, and (2) evaluating open-source AI tools for automatically transcribing child-directed speech in Korean, while exploring lexical, semantic, and pragmatic patterns for child language development studies. Both research projects were conducted using open-source NLP/AI tools and LLMs.
 
