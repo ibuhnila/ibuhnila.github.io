@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Two papers, "TrackList: Tracing Back Query Linguistic Diversity for Head and Tail Medical Knowledge in Open Large Language Models", and "Evaluating LLM-as-a-Judge for Medical Term Simplification", were accepted to BioNLP 2026🩺
+Two papers, "TrackList: Tracing Back Query Linguistic Diversity for Head and Tail Medical Knowledge in Open Large Language Models", and "Evaluating LLM-as-a-Judge for Medical Term Simplification", were accepted to BioNLP 2026🩺.
