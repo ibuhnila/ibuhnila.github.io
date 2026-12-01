@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper "Romance Reflexive Constructions Revisited" was accepted at the Universal Dependencies Workshop 2026 @LREC 2026 
+Our paper "Romance Reflexive Constructions Revisited" was accepted at the Universal Dependencies Workshop 2026 @LREC 2026. 
